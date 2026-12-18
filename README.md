@@ -17,7 +17,7 @@
 - 📱 Android & Flutter App Developer  
 - 🌐 Full-Stack Web Developer (**MERN Stack**)  
 - 🧠 Exploring **ASP.NET & Backend Development**  
-- 📦 Published Android App **CalcMate** on Play Store  
+- 📦 Published Android App **CalcMate** on Play Store and flutter App **QuoteSpark** on Playstore 
 - 🚀 Passionate about building useful applications  
 
 ---
